@@ -1,0 +1,16 @@
+button{
+    display: flex;
+    width: 297px;
+    height: 63px;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--darkred);
+}
+.btext{
+   color :#EDE8D4;
+    font-family:'mon';
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
