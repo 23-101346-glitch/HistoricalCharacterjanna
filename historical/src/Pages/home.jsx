@@ -31,6 +31,7 @@ const Home = () => {
                 </div>
                 <div className='s2img'></div>
             </div>
+            <h2 className='backgroundtext b2'>Marilyn Monroe</h2>
         </section>
     </body>
     </> );

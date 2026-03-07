@@ -5,12 +5,35 @@ button{
     justify-content: center;
     align-items: center;
     background-color: var(--darkred);
+    border: 2px solid #EDE8D4;
+    cursor: pointer;
+    transition: all 0.35s ease;
 }
+
 .btext{
-   color :#EDE8D4;
+    color:#EDE8D4;
     font-family:'mon';
     font-size: 24px;
-    font-style: normal;
     font-weight: 600;
-    line-height: normal;
+}
+
+/* Vintage hover */
+button:hover{
+    background-color:#7a1c1c;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    border-color: #d4af37; /* vintage gold */
+}
+
+button:hover .btext{
+    color:#d4af37;
+    letter-spacing: 1px;
+}
+button:hover{
+    background: linear-gradient(
+        120deg,
+        #7a1c1c,
+        #a52a2a,
+        #7a1c1c
+    );
 }

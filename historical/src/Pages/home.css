@@ -130,12 +130,16 @@ p{
         display: flex;
     align-items: center;
     justify-content: center;
+    position: relative;
+    z-index: 2;
 }
 .s2div1{
-    display: flex;
+  display: flex;
     align-items: center;
     flex-direction: row;
+    position: relative;
     justify-content: space-between;
+    z-index: 2;
 }
 .s2child{
     display: flex;
@@ -149,7 +153,13 @@ p{
 }
 .s2img{
     width: 521px;
-height: 768px;
-background-image: url(../assets/s2img.png);
+    height: 768px;
+    background-image: url(../assets/s2img.png);
     margin-top: -200px;
+}
+.b2{
+     color: rgba(160, 160, 160, 0.162);
+     transform: none;
+     z-index: 1;
+     margin-top: 520px;
 }
