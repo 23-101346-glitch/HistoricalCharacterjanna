@@ -20,6 +20,18 @@ const Home = () => {
                 <div className='s1img'></div>
             </div>
         </section>
+        <section className='s2'>
+            <div className='s2div1'>
+                <div className='s2child'>
+                    <h4>Who Was Marilyn Monroe?</h4>
+                    <p className='p'>Marilyn Monroe (1926–1962) shone like a star both on and off the silver screen. From a challenging childhood to the glitz of Hollywood, she became a symbol of glamour, charm, and bold individuality, starring in unforgettable films like Some Like It Hot and Gentlemen Prefer Blondes. Her smile, style, and magnetic presence captured the imagination of a generation—and still do today.
+                        More than just an icon of beauty, Marilyn was a muse, a dreamer, and a woman of depth. Her influence on fashion, art, and popular culture remains timeless, blending vulnerability with strength, and leaving a legacy that continues to inspire creativity, admiration, and fascination around the world.</p>
+                     <Button 
+                    btext= 'Read More'/>
+                </div>
+                <div className='s2img'></div>
+            </div>
+        </section>
     </body>
     </> );
 }
