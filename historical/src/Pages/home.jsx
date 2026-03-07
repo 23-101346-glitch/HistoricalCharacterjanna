@@ -2,6 +2,13 @@ import React from 'react';
 import './home.css'
 import Nav from '../Components/layout/nav';
 import Button from '../Components/common/buttons';
+import Slidetrackimg from '../Components/common/slidetrackimg';
+import m1 from '../assets/m1.png'
+import m2 from '../assets/m2.png'
+import m3 from '../assets/m3.png'
+import m4 from '../assets/m4.png'
+import m5 from '../assets/m5.png'
+import m6 from '../assets/m6.png'
 
 const Home = () => {
     return ( <>
@@ -32,6 +39,54 @@ const Home = () => {
                 <div className='s2img'></div>
             </div>
             <h2 className='backgroundtext b2'>Marilyn Monroe</h2>
+        </section>
+        <section className='s3'>
+            <h4 className='r'>Collage</h4>
+             <h3 className='r'>Hollywood Icon of the 1950s</h3>
+            <div class="filtape">
+
+                <div class="slide-track">
+                  <Slidetrackimg 
+                  img1={m1}/>
+                   <Slidetrackimg 
+                  img1={m2}/>
+                   <Slidetrackimg 
+                  img1={m3}/>
+                   <Slidetrackimg 
+                  img1={m4}/>
+                   <Slidetrackimg 
+                  img1={m5}/>
+                   <Slidetrackimg 
+                  img1={m6}/>
+                   <Slidetrackimg 
+                  img1={m1}/>
+                   <Slidetrackimg 
+                  img1={m2}/>
+                   <Slidetrackimg 
+                  img1={m3}/>
+                   <Slidetrackimg 
+                  img1={m4}/>
+                   <Slidetrackimg 
+                  img1={m5}/>
+                   <Slidetrackimg 
+                  img1={m6}/>
+                   <Slidetrackimg 
+                  img1={m1}/>
+                   <Slidetrackimg 
+                  img1={m2}/>
+                   <Slidetrackimg 
+                  img1={m3}/>
+                   <Slidetrackimg 
+                  img1={m4}/>
+                   <Slidetrackimg 
+                  img1={m5}/>
+                   <Slidetrackimg 
+                  img1={m6}/>
+                </div>
+
+            </div>
+            <Button 
+                    btext= 'View More'/>
         </section>
     </body>
     </> );

@@ -122,7 +122,7 @@ p{
 }
 .s2{
     width: 100%;
-    height:1000.281px;
+    height:1200.281px;
     background-image: url(../assets/s2.png);
     background-repeat: no-repeat;
     background-size: cover;
@@ -162,4 +162,51 @@ p{
      transform: none;
      z-index: 1;
      margin-top: 520px;
+}
+.s3{
+    width: 100%;
+    height: 763px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:40px;
+        margin-top: -130px;
+}
+.r{
+    color: var(--red);
+}
+.filtape{
+    width:100%;
+    height:332px;
+    background-image:url(../assets/filmtape.png);
+    background-size:cover;
+    background-position:center;
+    
+    display:flex;
+    align-items:center;
+
+    overflow:hidden;
+}
+.slide-track{
+    display:flex;
+    gap:40px;
+    animation: scroll 20s linear infinite;
+}
+.slide-track img{
+    width: 169.673px;
+    height: 220.417px;
+    object-fit:cover;
+}
+
+@keyframes scroll{
+
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(-50%);
+    }
+
 }
