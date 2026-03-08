@@ -159,8 +159,8 @@ p{
     background-image: url(../assets/s2.png);
     background-repeat: no-repeat;
     background-size: cover;
-        margin-top: -100px;
-        display: flex;
+    margin-top: -100px;
+    display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
@@ -204,7 +204,7 @@ p{
     align-items: center;
     justify-content: center;
     gap:40px;
-        margin-top: -130px;
+    margin-top: -130px;
 }
 .r{
     color: var(--red);
@@ -245,12 +245,11 @@ p{
 }
 .kiss{
     width: 334px;
-height: 245px;
-
-aspect-ratio: 319/234;
-background-image: url(../assets/kiss.png);
-position: absolute;
-margin-left: 1120px;
+    height: 245px;
+    aspect-ratio: 319/234;
+    background-image: url(../assets/kiss.png);
+    position: absolute;
+    margin-left: 1120px;
     margin-top: -300px;
     z-index: 2;
     background-size: contain;
@@ -279,9 +278,9 @@ margin-left: 1120px;
 }
 .s4line{
     width: 1295px;
-height: 3px;
-background-color: var(--red);
-margin-top: 30px;
+    height: 3px;
+    background-color: var(--red);
+    margin-top: 30px;
 }
 .yearsdiv{
     display: flex;
@@ -291,31 +290,162 @@ margin-top: 30px;
 }
 .yearr{
     color: rgba(140, 9, 1, 0.21);
-font-size: 96px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
+    font-size: 96px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+.yearr:hover{
+    color: var(--red);
+    transform: translateY(-5px) scale(1.05);
+    text-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    letter-spacing: 3px;
 }
 .rr{
     color: var(--red);
 }
 .img11{
     width: 246px;
-height: 368px;
-aspect-ratio: 123/184;
-background-size: contain;
-position: absolute;
+    height: 368px;
+    aspect-ratio: 123/184;
+    background-size: contain;
+    position: absolute;
     margin-left: 1120px;
     margin-top: -622px;
-background-repeat: no-repeat;
-background-image: url(../assets/year10.png);
+    background-repeat: no-repeat;
+    background-image: url(../assets/year10.png);
 }
 .img22{
     width: 374.584px;
-height: 224.751px;
-background-size: contain;
-position: absolute;
-margin-left: -850px;
-background-repeat: no-repeat;
-background-image: url(../assets/year\ 13.png);
+    height: 224.751px;
+    background-size: contain;
+    position: absolute;
+    margin-left: -850px;
+    background-repeat: no-repeat;
+    background-image: url(../assets/year\ 13.png);
+}
+.s5{
+    width: 100%;
+    height: 692px;
+    align-items: center;
+    justify-content: center;
+   display: flex;
+
+}
+.s5div{
+    width: 1244.74px;
+    height: 570.9px;
+     background-image: url(../assets/s6.png);
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quote{
+        color: #EDE8D4;
+    text-align: center;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 836px;
+}
+.s6{
+    width: 100%;
+    height: 908px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.s6div{
+    display: flex;
+    width: 1138px;
+    flex-direction: column;
+    align-items: center;
+    gap: 66px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.s6div2{
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    align-self: stretch;
+    flex-direction: row;
+}
+.s6child{
+    display: flex;
+width: 600px;
+flex-direction: column;
+align-items: center;
+}
+.music{
+    color: #8C0901;
+text-align: center;
+font-family: "perf";
+font-size: 72px;
+font-style: normal;
+font-weight: 400;
+line-height: 108px; /* 150% */
+}
+.musicdiv{
+    border: 8px solid #8C0901;
+    background: #EDE8D4;
+    width: 600px;
+    height: 453.8px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.musictitle{
+   color: #8C0901;
+    font-family: "play";
+    font-size: 28px;
+    font-weight: 500;
+    /* margin-top: 60px; */
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+.playbtn{
+    background:#8C0901;
+    color:#EDE8D4;
+    border:none;
+    padding:14px 36px;
+    font-family:'mon';
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+.pausebtn{
+    background:#EDE8D4;
+    color:#8C0901;
+    border:2px solid #8C0901;
+    padding:14px 36px;
+    font-family:'mon';
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    margin-top: 20px;
+}
+
+.pausebtn:hover{
+    background:#8C0901;
+    color:#EDE8D4;
+}
+
+.playbtn:hover{
+    background:#a30b02;
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(0,0,0,0.25);
+}
+.musicimg{
+    width: 521px;
+height: 528px;
+aspect-ratio: 74/75;
+background-image: url(../assets/musicc\ 1.png);
 }
