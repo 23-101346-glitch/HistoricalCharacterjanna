@@ -1,0 +1,64 @@
+.error{
+    background: #EDE8D4;
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    position: relative;
+}
+.errordiv{
+    display: flex;
+    width: 680px;
+    flex-direction: column;
+    align-items: center;
+    gap: 33px;
+}
+.four{
+    color: #8C0901;
+text-align: center;
+font-size: 128px;
+font-style: normal;
+font-weight: 400;
+line-height: 128px; /* 100% */
+}
+.pagenotfound{
+    color: #8C0901;
+text-align: center;
+font-family: "perf";
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+line-height: 80px; /* 125% */
+}
+.lost{
+    color: #8C0901;
+font-size: 28px;
+font-style: italic;
+font-weight: 400;
+line-height: 42px; /* 150% */
+}
+.ep{
+    color: #000;
+text-align: center;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: 27px; /* 150% */
+}
+
+.ebackgroundtext{
+    position: absolute;
+    color: rgba(160, 160, 160, 0.15);
+font-size: 306px;
+font-style: normal;
+font-weight: 400;
+line-height: 459px; /* 150% */
+    font-family: "perf";
+    font-weight: 400;
+    line-height: normal;
+    white-space: nowrap;
+    position: absolute;
+
+    pointer-events: none;
+}

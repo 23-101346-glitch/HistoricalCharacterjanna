@@ -1,0 +1,62 @@
+.footer{
+    width:100%;
+    background:#8C0901;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 0;
+}
+
+.footerdiv{
+    width:900px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+}
+
+.footerlogo{
+    font-family:"perf";
+    font-size:48px;
+    color:#EDE8D4;
+}
+
+.footertext{
+    color:#EDE8D4;
+    text-align:center;
+    font-family:"mon";
+    font-size:16px;
+    width:500px;
+}
+
+.footerlinks{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+}
+
+.footerlinks li a{
+    text-decoration: none;
+    color: #EDE8D4;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.footerlinks li a:hover{
+    color: #f5d7b5;
+}
+
+.copyright{
+    color:rgba(237,232,212,0.6);
+    font-size:14px;
+    font-family:"mon";
+}
+.footer::before{
+content:"Marilyn";
+position:absolute;
+font-family:"perf";
+font-size:200px;
+color:rgba(255,255,255,0.05);
+z-index:0;
+}

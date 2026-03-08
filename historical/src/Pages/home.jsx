@@ -11,6 +11,7 @@ import m4 from '../assets/m4.png';
 import m5 from '../assets/m5.png';
 import m6 from '../assets/m6.png';
 import music from '../assets/game-show-airstream-main-version-41856-00-58.mp3';
+import Footer from '../Components/layout/footer';
 
 const Home = () => {
 
@@ -47,9 +48,10 @@ const Home = () => {
   return (
     <>
       <Nav />
+      
 
       {/* HERO */}
-      <section className='s1 fadein slide-left'>
+      <section id="home" className='s1 fadein slide-left'>
         <h2 className='backgroundtext'>Marilyn Monroe</h2>
 
         <div className='s1div'>
@@ -69,7 +71,7 @@ const Home = () => {
       </section>
 
       {/* ABOUT */}
-      <section className='s2 fadein slide-left'>
+      <section id="about" className='s2 fadein slide-left'>
         <div className='s2div1'>
           <div className='s2child'>
             <h4>Who Was Marilyn Monroe?</h4>
@@ -88,7 +90,7 @@ const Home = () => {
       </section>
 
       {/* COLLAGE */}
-      <section className='s3 fadein slide-left'>
+      <section id="collage" className='s3 fadein slide-left'>
         <h4 className='r'>Collage</h4>
         <h3 className='r'>Hollywood Icon of the 1950s</h3>
 
@@ -105,7 +107,7 @@ const Home = () => {
       </section>
 
       {/* TIMELINE */}
-      <section className='s4'>
+      <section id="timeline" className='s4'>
         <h4 className='r'>Timeline</h4>
 
         <h2 className='year'>1953</h2>
@@ -129,7 +131,7 @@ const Home = () => {
       </section>
 
       {/* QUOTE */}
-      <section className='s5 fadein slide-left'>
+      <section id="quotes" className='s5 fadein slide-left'>
         <div className='s5div'>
           <h2 className='quote'>
             “Imperfection is beauty, madness is genius, and it's better to be absolutely ridiculous than absolutely boring.”
@@ -140,7 +142,7 @@ const Home = () => {
       </section>
 
       {/* MUSIC */}
-      <section className='s6'>
+      <section id="music" className='s6 fadein slide-left'>
         <div className='s6div'>
           <h4 className='r'>Step Into the Golden Age of Hollywood</h4>
 
@@ -168,7 +170,7 @@ const Home = () => {
           
         </div>
       </section>
-
+            <Footer />
     </>
   );
 };
